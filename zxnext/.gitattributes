@@ -1,0 +1,7 @@
+*.bit binary
+*.ROM binary
+*.nxi binary
+*.jpg binary
+*.png binary
+*.sh text eol=lf
+core.cfg text eol=lf
